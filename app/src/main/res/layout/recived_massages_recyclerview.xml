@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/linearLayout"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="15dp"
+        android:minWidth="90dp"
+        android:background="@drawable/bg_received_message">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1111111111111111111111111111111111111"
+            android:textColor="#CACACA"
+            android:textSize="15dp"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="15dp"
+            android:id="@+id/recived_massages_wall"
+            android:textStyle="italic"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="6dp"
+            android:gravity="center">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="3"
+                android:layout_height="match_parent"
+                android:text="00:00"
+                android:id="@+id/time"
+                android:gravity="left"
+                android:paddingStart="10dp"
+                android:textSize="12dp"
+                android:textColor="#929292"/>
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"/>
+            <ImageView
+                android:layout_width="20dp"
+                app:tint="#448AFF"
+                android:id="@+id/deliveryStatus"
+                android:layout_height="20dp"
+                android:src="@drawable/devevary_status"/>
+        </LinearLayout>
+        </LinearLayout>
+
+
+
+
+
+</LinearLayout>

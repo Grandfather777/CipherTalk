@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#121212"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="20dp">
+
+        <TextView
+            android:id="@+id/contact_name"
+            android:layout_width="0dp"
+            android:layout_weight="5"
+            android:layout_height="wrap_content"
+            android:paddingVertical="20dp"
+            android:text="name"
+            android:textColor="#E0E0E0"
+            android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/delete_contact"
+            android:layout_width="0dp"
+            android:layout_weight="3"
+            android:layout_height="wrap_content"
+            android:text="delete"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#B00020"
+            android:textSize="10dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/contact_address"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0000000000"
+        android:textColor="#A0A0A0"
+        android:textSize="20dp"
+        android:paddingHorizontal="20dp"
+        android:paddingBottom="10dp"/>
+
+</LinearLayout>

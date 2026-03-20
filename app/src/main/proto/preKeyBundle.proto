@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package messaging;
+
+option java_package = "com.example.massageapp";
+option java_outer_classname = "PreKeyBundleProto";
+
+// PreKeyBundle message for serialization
+message PreKeyBundle {
+  int32 registrationId = 1;
+  int32 deviceId = 2;
+  int32 preKeyId = 3;
+  bytes preKeyPublic = 4;
+  int32 signedPreKeyId = 5;
+  bytes signedPreKeyPublic = 6;
+  bytes signedPreKeySignature = 7;
+  bytes identityKey = 8;
+  string aESKey = 9;
+  string hash = 10;
+}

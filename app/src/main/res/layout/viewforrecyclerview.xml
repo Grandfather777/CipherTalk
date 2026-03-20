@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#121212"
+    android:padding="20dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/massage"
+        android:text="message"
+        android:textColor="#BFBFBF"
+        android:textSize="20dp"
+        android:padding="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="address"
+            android:textColor="#9E9E9E"
+            android:id="@+id/address"
+            android:padding="12dp"
+            android:gravity="start"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="date"
+            android:textColor="#9E9E9E"
+            android:layout_weight="1"
+            android:id="@+id/date"
+            android:padding="12dp"
+            android:gravity="end"/>
+
+    </LinearLayout>
+</LinearLayout>
